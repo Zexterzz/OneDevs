@@ -21,6 +21,10 @@ section h2 {
   color: #4fc3f7;
 }
 
+section p {
+  text-align: center; 
+}
+
 
 .cards {
   display: flex;
